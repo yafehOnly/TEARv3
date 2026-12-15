@@ -1,0 +1,17 @@
+# Python bytecode & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+
+# PyInstaller / Executable artifacts
+TEAR/build/
+TEAR/dist/
+*.spec
+*.exe
+
+# Temporary generated files
+TEAR/reports/
+TEAR/assets/vehicle_photos/temp_qr_code*.png

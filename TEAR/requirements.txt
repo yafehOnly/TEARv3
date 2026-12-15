@@ -1,0 +1,6 @@
+flet==0.28.3
+Flask>=3.0.0
+fpdf>=1.7.2
+qrcode>=7.4.2
+pillow>=10.0.0
+Werkzeug>=3.0.0
